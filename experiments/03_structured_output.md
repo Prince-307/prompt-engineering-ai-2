@@ -93,13 +93,15 @@ Input: `Rahul Patel booked an appointment on 15 January 2027. The consultation f
 
 ### T2 — Messy Paragraph
 
-Canonical dataset input: `Hey, just confirming that Priya Shah has her appointment scheduled for March 5, 2027. Please note that the payment she needs to make is 3500 rupees.`
-
-> **Provenance Note:** An earlier archived note recorded an abbreviated version of this input (`Priya Shah's appointment is scheduled for March 5, 2027. Payment is 3500 rupees.`). Both versions yield the same extracted fields below; independent fresh-chat testing should use the canonical dataset wording.
+- **Canonical Dataset Input** (`datasets/json_test_cases.md`): `Hey, just confirming that Priya Shah has her appointment scheduled for March 5, 2027. Please note that the payment she needs to make is 3500 rupees.`
+- **Original Archived Input**: `Priya Shah's appointment is scheduled for March 5, 2027. Payment is 3500 rupees.`
+- **Original Archived Output** (from the abbreviated input above):
 
 ```json
 { "name": "Priya Shah", "date": "2027-03-05", "amount": 3500 }
 ```
+
+- **Canonical-Input Rerun Status**: Pending an independent fresh-chat run using the canonical dataset wording.
 
 ### T3 — Informal Message
 

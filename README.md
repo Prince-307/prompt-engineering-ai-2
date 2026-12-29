@@ -64,7 +64,7 @@ prompt-engineering-ai-2/
 | Chain-of-Thought | 5 | 100% |
 | Structured Output | 5 | 100% |
 
-These are preliminary results from the documented model outputs. Independent reproducibility tests and formal JSON Schema validation are additional verification tasks.
+These are preliminary results from the documented model outputs. All five Experiment 3 JSON objects passed validation against [schemas/record.schema.json](schemas/record.schema.json); independent fresh-chat reproducibility tests remain pending.
 
 ## Key Learnings
 
