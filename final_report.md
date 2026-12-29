@@ -285,7 +285,7 @@ The prompt included:
 
 ### Evaluation Results
 
-| Test | JSON Syntax | Schema Inspection | Extraction |
+| Test | JSON Syntax | Schema Validation | Extraction |
 | --- | --- | --- | --- |
 | T1 | Pass | Pass | Correct |
 | T2 | Pass | Pass | Correct |
@@ -299,7 +299,7 @@ The prompt included:
 
 `Success Rate = (5/5) × 100 = 100%`
 
-This is a preliminary result based on manual inspection, not independently executed JSON Schema validation.
+All five JSON outputs passed schema validation against `schemas/record.schema.json`. Schema validity alone does not prove extraction accuracy; extraction accuracy was verified against `datasets/json_test_cases.md`, and independent fresh-chat reproduction remains pending. Note also that an earlier archived T2 record used an abbreviated wording rather than the canonical `datasets/json_test_cases.md` wording.
 
 ### Analysis
 
@@ -341,7 +341,7 @@ The experiment demonstrates how explicit schemas and strict output instructions 
 1. The experiments use relatively small datasets.
 2. Results are specific to the tested model and selected inputs.
 3. The preliminary outputs were generated within the same conversation and require independent fresh-chat reproduction.
-4. JSON Schema compliance requires separate formal validation.
+4. In Experiment 3, an earlier archived T2 input differed from the canonical dataset wording (`datasets/json_test_cases.md`), and schema validity alone does not prove extraction accuracy.
 5. API-enforced structured output was not evaluated.
 6. The results should not be generalized to all LLM tasks.
 
@@ -359,9 +359,9 @@ Prompt engineering is therefore an important skill for developing reliable and p
 
 ## Project Status
 
-Three experiments completed at the initial testing stage.
+Three experiments completed at the initial testing stage, with exact prompts preserved in `experiments/01_zero_shot_vs_few_shot.md`, `experiments/02_chain_of_thought.md`, and `experiments/03_structured_output.md`, and JSON Schema validation passed against `schemas/record.schema.json`.
 
-Independent reproducibility testing and formal JSON Schema validation remain additional verification tasks.
+Independent fresh-chat reproducibility testing remains pending.
 
 ## Author
 

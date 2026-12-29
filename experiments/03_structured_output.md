@@ -93,7 +93,9 @@ Input: `Rahul Patel booked an appointment on 15 January 2027. The consultation f
 
 ### T2 — Messy Paragraph
 
-Input: `Priya Shah's appointment is scheduled for March 5, 2027. Payment is 3500 rupees.`
+Canonical dataset input: `Hey, just confirming that Priya Shah has her appointment scheduled for March 5, 2027. Please note that the payment she needs to make is 3500 rupees.`
+
+> **Provenance Note:** An earlier archived note recorded an abbreviated version of this input (`Priya Shah's appointment is scheduled for March 5, 2027. Payment is 3500 rupees.`). Both versions yield the same extracted fields below; independent fresh-chat testing should use the canonical dataset wording.
 
 ```json
 { "name": "Priya Shah", "date": "2027-03-05", "amount": 3500 }
@@ -127,13 +129,13 @@ Input: `On 25th June 2027, a booking was made by Karan Mehta. Amount due: INR 4,
 
 | Test | JSON Syntax | Schema Compliance | Extraction |
 | --- | --- | --- | --- |
-| T1 | Pass | Pass* | Correct |
-| T2 | Pass | Pass* | Correct |
-| T3 | Pass | Pass* | Correct |
-| T4 | Pass | Pass* | Correct |
-| T5 | Pass | Pass* | Correct |
+| T1 | Pass | Pass | Correct |
+| T2 | Pass | Pass | Correct |
+| T3 | Pass | Pass | Correct |
+| T4 | Pass | Pass | Correct |
+| T5 | Pass | Pass | Correct |
 
-*\*Schema compliance is provisionally assessed by inspection. A separate automated JSON Schema validation is pending.*
+*Note: All five JSON outputs passed schema validation against `schemas/record.schema.json`. Schema validity alone does not prove extraction accuracy; extraction accuracy was verified separately against `datasets/json_test_cases.md`.*
 
 ## 7. Success Rate
 
@@ -154,7 +156,8 @@ Input: `On 25th June 2027, a booking was made by Karan Mehta. Amount due: INR 4,
 
 - Only five test cases were evaluated.
 - The outputs were generated within the same conversation rather than independent fresh-chat runs.
-- JSON Schema compliance was inspected but not yet independently validated using a validator.
+- An earlier archived T2 input differed in wording from the canonical dataset (`datasets/json_test_cases.md`).
+- Schema validity alone does not prove extraction accuracy.
 - Prompt instructions alone do not guarantee structured-output compliance.
 - API-level structured output enforcement was not evaluated.
 
