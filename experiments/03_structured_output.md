@@ -132,7 +132,7 @@ Input: `On 25th June 2027, a booking was made by Karan Mehta. Amount due: INR 4,
 | Test | JSON Syntax | Schema Compliance | Extraction |
 | --- | --- | --- | --- |
 | T1 | Pass | Pass | Correct |
-| T2 | Pass | Pass | Correct |
+| T2 | Pass | Pass | Archived output correct for abbreviated input; canonical-input rerun pending |
 | T3 | Pass | Pass | Correct |
 | T4 | Pass | Pass | Correct |
 | T5 | Pass | Pass | Correct |
