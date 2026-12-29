@@ -101,7 +101,15 @@ Input: `Rahul Patel booked an appointment on 15 January 2027. The consultation f
 { "name": "Priya Shah", "date": "2027-03-05", "amount": 3500 }
 ```
 
-- **Canonical-Input Rerun Status**: Pending an independent fresh-chat run using the canonical dataset wording.
+- **Canonical-Input Rerun Status**: **Verified** — Independently reproduced in a fresh ChatGPT conversation using the canonical dataset wording:
+
+```json
+{
+  "name": "Priya Shah",
+  "date": "2027-03-05",
+  "amount": 3500
+}
+```
 
 ### T3 — Informal Message
 
@@ -132,7 +140,7 @@ Input: `On 25th June 2027, a booking was made by Karan Mehta. Amount due: INR 4,
 | Test | JSON Syntax | Schema Compliance | Extraction |
 | --- | --- | --- | --- |
 | T1 | Pass | Pass | Correct |
-| T2 | Pass | Pass | Correct |
+| T2 | Pass | Pass | Correct (archived abbreviated input and canonical fresh-chat rerun both verified) |
 | T3 | Pass | Pass | Correct |
 | T4 | Pass | Pass | Correct |
 | T5 | Pass | Pass | Correct |
@@ -157,8 +165,8 @@ Input: `On 25th June 2027, a booking was made by Karan Mehta. Amount due: INR 4,
 ## 9. Limitations
 
 - Only five test cases were evaluated.
-- The outputs were generated within the same conversation rather than independent fresh-chat runs.
-- An earlier archived T2 input differed in wording from the canonical dataset (`datasets/json_test_cases.md`).
+- T1, T3, T4, and T5 outputs were generated within the initial conversation; T2 was additionally verified in an independent fresh-chat run using the canonical dataset wording (`datasets/json_test_cases.md`).
+- An earlier archived T2 input differed in wording from the canonical dataset (`datasets/json_test_cases.md`), though both produced the same extracted fields.
 - Schema validity alone does not prove extraction accuracy.
 - Prompt instructions alone do not guarantee structured-output compliance.
 - API-level structured output enforcement was not evaluated.

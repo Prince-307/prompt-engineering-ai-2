@@ -164,3 +164,34 @@ Both Direct Prompting and Chain-of-Thought Prompting successfully solved all fiv
 However, Chain-of-Thought prompting provided transparent intermediate calculations, making the answers easier to understand and verify.
 
 The experiment demonstrates that requesting step-by-step explanations can improve the interpretability of model outputs even when measured final-answer accuracy remains unchanged.
+
+## 9. Independent Fresh-Chat Verification
+
+### Direct Prompting Fresh-Chat Reproduction (Verified)
+
+- **Result**: `5 / 5` correct (`100%` accuracy against `datasets/reasoning_problems.md`)
+- **Raw Output**:
+
+```text
+Q1: ₹180
+
+Q2: 7.2 days
+
+Q3: ₹4,200
+
+Q4: 75 km/h
+
+Q5: Father: 30 years; Son: 10 years
+```
+
+### Chain-of-Thought Fresh-Chat Reproduction (Verified)
+
+- **Result**: `5 / 5` correct (`100%` accuracy against `datasets/reasoning_problems.md`)
+- **Raw Output Summary**:
+  - `Q1`: ₹180 Profit
+  - `Q2`: 7.2 days
+  - `Q3`: ₹4,200
+  - `Q4`: 75 km/h
+  - `Q5`: Son: 10 years; Father: 30 years
+
+> **Status: Verified** — Both Direct Prompting and Chain-of-Thought Prompting have been independently reproduced in fresh ChatGPT conversations (`5/5` = `100%` each).

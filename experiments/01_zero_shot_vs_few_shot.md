@@ -1,6 +1,6 @@
 # Experiment 1: Zero-Shot vs Few-Shot Prompting
 
-> **Status: Provisional** — Keep these results marked provisional until the independent fresh-conversation runs are completed.
+> **Status: Verified** — Both Zero-Shot and Few-Shot results have been independently reproduced in fresh ChatGPT conversations (`10/10` = `100%` each).
 
 ## 1. Objective
 
@@ -202,3 +202,41 @@ In this experiment, zero-shot and few-shot prompting achieved identical accuracy
 The results suggest that few-shot examples do not necessarily improve performance when the classification task is relatively straightforward and the instructions are sufficiently clear.
 
 Further testing with ambiguous and complex reviews would help determine whether few-shot prompting provides additional benefits.
+
+## 9. Independent Fresh-Chat Verification
+
+### Zero-Shot Fresh-Chat Reproduction (Verified)
+
+- **Result**: `10 / 10` correct (`100%` accuracy against `datasets/sentiment_test_cases.md`)
+- **Raw Output**:
+
+```text
+T1: Positive
+T2: Negative
+T3: Neutral
+T4: Positive
+T5: Negative
+T6: Neutral
+T7: Positive
+T8: Negative
+T9: Neutral
+T10: Positive
+```
+
+### Few-Shot Fresh-Chat Reproduction (Verified)
+
+- **Result**: `10 / 10` correct (`100%` accuracy against `datasets/sentiment_test_cases.md`)
+- **Raw Output**:
+
+```text
+T1: Positive
+T2: Negative
+T3: Neutral
+T4: Positive
+T5: Negative
+T6: Neutral
+T7: Positive
+T8: Negative
+T9: Neutral
+T10: Positive
+```

@@ -64,7 +64,7 @@ prompt-engineering-ai-2/
 | Chain-of-Thought | 5 | 100% |
 | Structured Output | 5 | 100% |
 
-These are preliminary results from the documented model outputs. All five Experiment 3 JSON objects passed validation against [schemas/record.schema.json](schemas/record.schema.json); independent fresh-chat reproducibility tests remain pending.
+These results have been verified against the documented datasets. All five Experiment 3 JSON objects passed validation against [schemas/record.schema.json](schemas/record.schema.json), and independent fresh-chat runs verified Experiment 1 (Zero-Shot and Few-Shot), Experiment 2 (Direct and Chain-of-Thought), and Experiment 3's canonical T2 input.
 
 ## Key Learnings
 

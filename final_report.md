@@ -288,7 +288,7 @@ The prompt included:
 | Test | JSON Syntax | Schema Validation | Extraction |
 | --- | --- | --- | --- |
 | T1 | Pass | Pass | Correct |
-| T2 | Pass | Pass | Correct |
+| T2 | Pass | Pass | Correct (archived abbreviated input and canonical fresh-chat rerun both verified) |
 | T3 | Pass | Pass | Correct |
 | T4 | Pass | Pass | Correct |
 | T5 | Pass | Pass | Correct |
@@ -299,7 +299,7 @@ The prompt included:
 
 `Success Rate = (5/5) × 100 = 100%`
 
-All five JSON outputs passed schema validation against `schemas/record.schema.json`. Schema validity alone does not prove extraction accuracy; extraction accuracy was verified against `datasets/json_test_cases.md`, and independent fresh-chat reproduction remains pending. Note also that an earlier archived T2 record used an abbreviated wording rather than the canonical `datasets/json_test_cases.md` wording.
+All five JSON outputs passed schema validation against `schemas/record.schema.json`. Schema validity alone does not prove extraction accuracy; extraction accuracy was verified against `datasets/json_test_cases.md`, and the canonical T2 input was additionally verified in an independent fresh-chat rerun. Note that an earlier archived T2 record used an abbreviated wording, while T1, T3, T4, and T5 remain from the initial conversation.
 
 ### Analysis
 
@@ -340,7 +340,7 @@ The experiment demonstrates how explicit schemas and strict output instructions 
 
 1. The experiments use relatively small datasets.
 2. Results are specific to the tested model and selected inputs.
-3. The preliminary outputs were generated within the same conversation and require independent fresh-chat reproduction.
+3. Experiment 1 and Experiment 2 outputs were independently reproduced in fresh ChatGPT conversations; in Experiment 3, the canonical T2 input was reproduced in a fresh ChatGPT conversation while T1, T3, T4, and T5 are from the initial conversation.
 4. In Experiment 3, an earlier archived T2 input differed from the canonical dataset wording (`datasets/json_test_cases.md`), and schema validity alone does not prove extraction accuracy.
 5. API-enforced structured output was not evaluated.
 6. The results should not be generalized to all LLM tasks.
@@ -359,9 +359,9 @@ Prompt engineering is therefore an important skill for developing reliable and p
 
 ## Project Status
 
-Three experiments completed at the initial testing stage, with exact prompts preserved in `experiments/01_zero_shot_vs_few_shot.md`, `experiments/02_chain_of_thought.md`, and `experiments/03_structured_output.md`, and JSON Schema validation passed against `schemas/record.schema.json`.
+All three experiments are complete, with exact prompts preserved in `experiments/01_zero_shot_vs_few_shot.md`, `experiments/02_chain_of_thought.md`, and `experiments/03_structured_output.md`, and JSON Schema validation passed against `schemas/record.schema.json`.
 
-Independent fresh-chat reproducibility testing remains pending.
+Independent fresh-chat verification has been completed for Experiment 1 (Zero-Shot and Few-Shot), Experiment 2 (Direct and Chain-of-Thought), and Experiment 3's canonical T2 input.
 
 ## Author
 
