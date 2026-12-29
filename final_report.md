@@ -288,7 +288,7 @@ The prompt included:
 | Test | JSON Syntax | Schema Validation | Extraction |
 | --- | --- | --- | --- |
 | T1 | Pass | Pass | Correct |
-| T2 | Pass | Pass | Correct |
+| T2 | Pass | Pass | Archived output correct for abbreviated input; canonical-input rerun pending |
 | T3 | Pass | Pass | Correct |
 | T4 | Pass | Pass | Correct |
 | T5 | Pass | Pass | Correct |
